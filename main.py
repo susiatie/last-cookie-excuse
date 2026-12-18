@@ -1,4 +1,7 @@
-"""Last cookie excuse: a single line written to /output/entry.txt."""
+"""Last cookie excuse: a single line written to /output/entry.txt.
+
+The secure facility has no visiting hours.
+"""
 
 EXCUSE_PARTS = [
     "I didn't eat the last cookie, Emma.",
